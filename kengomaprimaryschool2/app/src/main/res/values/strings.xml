@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Kengoma Primary School</string>
+    <string name="label_student_name">Student Name</string>
+    <string name="hint_student_name">Enter full name</string>
+    <string name="label_age">Age</string>
+    <string name="hint_age">Enter age</string>
+    <string name="label_class_level">Class Level</string>
+    <string name="hint_class_level">Enter class (e.g., Grade 1)</string>
+    <string name="label_parent_contact">Parent Contact Number</string>
+    <string name="hint_parent_contact">Enter contact number</string>
+    <string name="btn_submit">Submit Registration</string>
+    <string name="registration_success">Registration Successful for %s</string>
+    <string name="error_empty_name">Please enter student name</string>
+    <string name="desc_school_logo">School Logo</string>
+    <string name="registration_title">Student Registration</string>
+
+</resources>

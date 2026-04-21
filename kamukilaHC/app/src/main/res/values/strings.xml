@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">kamukilaHC</string>
+    <string name="title_symptom_checker">Patient Symptom Checker</string>
+    <string name="welcome_message">Welcome to Kamukila Health Clinic</string>
+    <string name="hint_patient_name">Patient Name</string>
+    <string name="hint_patient_age">Patient Age</string>
+    <string name="label_select_symptoms">Select Symptoms:</string>
+    <string name="symptom_fever">Fever</string>
+    <string name="symptom_cough">Cough</string>
+    <string name="symptom_headache">Headache</string>
+    <string name="symptom_stomach_pain">Stomach Pain</string>
+    <string name="label_select_severity">Select Severity:</string>
+    <string name="severity_mild">Mild</string>
+    <string name="severity_moderate">Moderate</string>
+    <string name="severity_severe">Severe</string>
+    <string name="btn_submit">Submit</string>
+    <string name="error_fill_fields">Please enter patient name and age</string>
+    <string name="error_select_severity">Please select severity level</string>
+    <string name="summary_header">Patient Summary:</string>
+    <string name="summary_name">Name: %s</string>
+    <string name="summary_age">Age: %s</string>
+    <string name="summary_symptoms">Symptoms: %s</string>
+    <string name="summary_severity">Severity: %s</string>
+</resources>
